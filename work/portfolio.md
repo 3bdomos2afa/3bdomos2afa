@@ -2,47 +2,27 @@
 
 # Personal Portfolio
 
-A single-page showcase with motion and a GitHub Pages pipeline.
+A single scrolling site for my introduction, skills, selected projects and contact details.
 
-![Project cover featuring the current portfolio landing screen](../assets/work/case-portfolio.jpg)
+## What runs on the live site
 
-## The brief
+The published page uses **HTML, CSS and vanilla JavaScript**. Its sections, responsive styles and animation logic are in the root [`index.html`](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/index.html). Plain JavaScript handles the typed headline, scroll progress and canvas particle background. Vite builds the static output, and GitHub Actions deploys it to GitHub Pages.
 
-The current portfolio brings an introduction, skills, projects and contact into one scrolling page. The design uses a dark backdrop with blue-purple light effects and animation.
+| Layer | Technology | Where to look |
+| :--- | :--- | :--- |
+| Page structure | HTML | [Sections and project cards](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/index.html#L175) |
+| Layout and motion | Inline CSS and JavaScript | [Styles and script](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/index.html) |
+| Build and publishing | Vite, GitHub Actions, GitHub Pages | [Pages workflow](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/.github/workflows/pages.yml) |
 
-## What the project includes
+## Separate React implementation
 
-- **Page composition:** The page stitches together the hero, about, skills, projects and contact sections.
-- **Motion as a separate layer:** The loading screen, cursor, particles, glowing backgrounds and transitions live in separate components rather than a single page file.
-- **Deployment:** The GitHub Actions workflow builds the Vite app and deploys its output to GitHub Pages.
-
-## A closer look at the implementation
-
-**Why isolate visual effects?** The page composes its sections and effects as components. Project content can be changed without reworking the loading screen, cursor or background. [Read the source](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/src/pages/Index.tsx).
-
-## Languages and tools
-
-| Technology | What it does here |
-| :--- | :--- |
-| TypeScript, React, Vite | Page components and production build |
-| Tailwind CSS, shadcn/ui | Styles and reusable UI |
-| Framer Motion | Transitions and animations |
-| Vitest, GitHub Actions | Tests and deployment |
-
-## Where to start in the code
-
-- [Page composition](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/src/pages/Index.tsx)
-- [Reusable sections](https://github.com/3bdomos2afa/3bdomos2afa.github.io/tree/main/src/components)
-- [Pages deployment](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/.github/workflows/pages.yml)
-- [Test config](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/vitest.config.ts)
+The repository also contains a [React and TypeScript implementation](https://github.com/3bdomos2afa/3bdomos2afa.github.io/blob/main/src/pages/Index.tsx) with Tailwind CSS, reusable components and Framer Motion. That code is not mounted by the published page. This is separate from the older [Next.js portfolio](first-portfolio.md).
 
 ## Try or inspect it
 
-Start with the [project setup and README](https://github.com/3bdomos2afa/3bdomos2afa.github.io#readme) or open the [live site](https://3bdomos2afa.github.io/).
+Open the [published site](https://3bdomos2afa.github.io/) or follow the [repository setup](https://github.com/3bdomos2afa/3bdomos2afa.github.io#readme).
 
-> This is the current public site. The earlier Next.js portfolio is a separate project.
-
-**بالعربي:** موقعي الشخصي الحالي؛ بيعرض المشاريع والمهارات وبيتحدّث عبر GitHub Pages.
+**بالعربي:** الموقع المنشور معمول بـ HTML وCSS وJavaScript، وVite بيجهّز ملفات النشر على GitHub Pages. الريبو فيه كمان نسخة React وTypeScript، بس مش هي اللي بتشتغل على الموقع المنشور.
 
 ---
 
