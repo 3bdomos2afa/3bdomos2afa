@@ -43,7 +43,7 @@ I’m Abdelrahman, a computer science student at Sinai University in Egypt. I bu
 ## More projects
 
 **04 / [Personal Portfolio](work/portfolio.md)**  
-A single-page showcase with motion and a GitHub Pages pipeline. [Case study →](work/portfolio.md) · [Source](https://github.com/3bdomos2afa/3bdomos2afa.github.io)
+An HTML, CSS and JavaScript showcase with motion, built with Vite and published on GitHub Pages. [Case study →](work/portfolio.md) · [Source](https://github.com/3bdomos2afa/3bdomos2afa.github.io)
 
 **05 / [SQL Server Coursework](work/sql-server.md)**  
 An ER diagram, a relational schema and query exercises in T-SQL. [Case study →](work/sql-server.md) · [Source](https://github.com/3bdomos2afa/FullStack-Tasks)
